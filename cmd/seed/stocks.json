@@ -1,0 +1,602 @@
+[
+  {
+    "code": "BBCA",
+    "name": "Bank Central Asia Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BBRI",
+    "name": "Bank Rakyat Indonesia (Persero) Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BMRI",
+    "name": "Bank Mandiri (Persero) Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BBNI",
+    "name": "Bank Negara Indonesia (Persero) Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BRIS",
+    "name": "Bank Syariah Indonesia Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BBTN",
+    "name": "Bank Tabungan Negara (Persero) Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BNGA",
+    "name": "Bank CIMB Niaga Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BDMN",
+    "name": "Bank Danamon Indonesia Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BNLI",
+    "name": "Bank Permata Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "MEGA",
+    "name": "Bank Mega Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "PNBN",
+    "name": "Bank Pan Indonesia Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "NISP",
+    "name": "Bank OCBC NISP Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "TLKM",
+    "name": "Telkom Indonesia (Persero) Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "ISAT",
+    "name": "Indosat Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "EXCL",
+    "name": "XL Axiata Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "TOWR",
+    "name": "Sarana Menara Nusantara Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "TBIG",
+    "name": "Tower Bersama Infrastructure Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "MTEL",
+    "name": "Dayamitra Telekomunikasi Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "ASII",
+    "name": "Astra International Tbk",
+    "sector": "Industrials",
+    "has_prices": false
+  },
+  {
+    "code": "UNTR",
+    "name": "United Tractors Tbk",
+    "sector": "Industrials",
+    "has_prices": false
+  },
+  {
+    "code": "AUTO",
+    "name": "Astra Otoparts Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "UNVR",
+    "name": "Unilever Indonesia Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "ICBP",
+    "name": "Indofood CBP Sukses Makmur Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "INDF",
+    "name": "Indofood Sukses Makmur Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "MYOR",
+    "name": "Mayora Indah Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "KLBF",
+    "name": "Kalbe Farma Tbk",
+    "sector": "Healthcare",
+    "has_prices": false
+  },
+  {
+    "code": "SIDO",
+    "name": "Industri Jamu dan Farmasi Sido Muncul Tbk",
+    "sector": "Healthcare",
+    "has_prices": false
+  },
+  {
+    "code": "HMSP",
+    "name": "H.M. Sampoerna Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "GGRM",
+    "name": "Gudang Garam Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "CPIN",
+    "name": "Charoen Pokphand Indonesia Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "JPFA",
+    "name": "Japfa Comfeed Indonesia Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "AMRT",
+    "name": "Sumber Alfaria Trijaya Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "MAPI",
+    "name": "Mitra Adiperkasa Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "ACES",
+    "name": "Aspirasi Hidup Indonesia Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "ERAA",
+    "name": "Erajaya Swasembada Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "ADRO",
+    "name": "Adaro Energy Indonesia Tbk",
+    "sector": "Energy",
+    "has_prices": false
+  },
+  {
+    "code": "PTBA",
+    "name": "Bukit Asam Tbk",
+    "sector": "Energy",
+    "has_prices": false
+  },
+  {
+    "code": "ITMG",
+    "name": "Indo Tambangraya Megah Tbk",
+    "sector": "Energy",
+    "has_prices": false
+  },
+  {
+    "code": "BYAN",
+    "name": "Bayan Resources Tbk",
+    "sector": "Energy",
+    "has_prices": false
+  },
+  {
+    "code": "PGAS",
+    "name": "Perusahaan Gas Negara Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "MEDC",
+    "name": "Medco Energi Internasional Tbk",
+    "sector": "Energy",
+    "has_prices": false
+  },
+  {
+    "code": "AKRA",
+    "name": "AKR Corporindo Tbk",
+    "sector": "Energy",
+    "has_prices": false
+  },
+  {
+    "code": "ANTM",
+    "name": "Aneka Tambang Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "INCO",
+    "name": "Vale Indonesia Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "MDKA",
+    "name": "Merdeka Copper Gold Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "TINS",
+    "name": "Timah Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "HRUM",
+    "name": "Harum Energy Tbk",
+    "sector": "Energy",
+    "has_prices": false
+  },
+  {
+    "code": "PGEO",
+    "name": "Pertamina Geothermal Energy Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "ESSA",
+    "name": "ESSA Industries Indonesia Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "SMGR",
+    "name": "Semen Indonesia (Persero) Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "INTP",
+    "name": "Indocement Tunggal Prakarsa Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "TPIA",
+    "name": "Chandra Asri Pacific Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "BRPT",
+    "name": "Barito Pacific Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "INKP",
+    "name": "Indah Kiat Pulp & Paper Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "TKIM",
+    "name": "Pabrik Kertas Tjiwi Kimia Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "BSDE",
+    "name": "Bumi Serpong Damai Tbk",
+    "sector": "Properties & Real Estate",
+    "has_prices": false
+  },
+  {
+    "code": "CTRA",
+    "name": "Ciputra Development Tbk",
+    "sector": "Properties & Real Estate",
+    "has_prices": false
+  },
+  {
+    "code": "PWON",
+    "name": "Pakuwon Jati Tbk",
+    "sector": "Properties & Real Estate",
+    "has_prices": false
+  },
+  {
+    "code": "SMRA",
+    "name": "Summarecon Agung Tbk",
+    "sector": "Properties & Real Estate",
+    "has_prices": false
+  },
+  {
+    "code": "LPKR",
+    "name": "Lippo Karawaci Tbk",
+    "sector": "Properties & Real Estate",
+    "has_prices": false
+  },
+  {
+    "code": "JSMR",
+    "name": "Jasa Marga (Persero) Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "WIKA",
+    "name": "Wijaya Karya (Persero) Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "PTPP",
+    "name": "PP (Persero) Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "ADHI",
+    "name": "Adhi Karya (Persero) Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "WSKT",
+    "name": "Waskita Karya (Persero) Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "GOTO",
+    "name": "GoTo Gojek Tokopedia Tbk",
+    "sector": "Technology",
+    "has_prices": false
+  },
+  {
+    "code": "BUKA",
+    "name": "Bukalapak.com Tbk",
+    "sector": "Technology",
+    "has_prices": false
+  },
+  {
+    "code": "EMTK",
+    "name": "Elang Mahkota Teknologi Tbk",
+    "sector": "Technology",
+    "has_prices": false
+  },
+  {
+    "code": "SCMA",
+    "name": "Surya Citra Media Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "MNCN",
+    "name": "Media Nusantara Citra Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "MIKA",
+    "name": "Mitra Keluarga Karyasehat Tbk",
+    "sector": "Healthcare",
+    "has_prices": false
+  },
+  {
+    "code": "HEAL",
+    "name": "Medikaloka Hermina Tbk",
+    "sector": "Healthcare",
+    "has_prices": false
+  },
+  {
+    "code": "SILO",
+    "name": "Siloam International Hospitals Tbk",
+    "sector": "Healthcare",
+    "has_prices": false
+  },
+  {
+    "code": "CMNP",
+    "name": "Citra Marga Nusaphala Persada Tbk",
+    "sector": "Infrastructures",
+    "has_prices": false
+  },
+  {
+    "code": "ISSP",
+    "name": "Steel Pipe Industry of Indonesia Tbk",
+    "sector": "Basic Materials",
+    "has_prices": false
+  },
+  {
+    "code": "GJTL",
+    "name": "Gajah Tunggal Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "SSMS",
+    "name": "Sawit Sumbermas Sarana Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "AALI",
+    "name": "Astra Agro Lestari Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "LSIP",
+    "name": "PP London Sumatra Indonesia Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "TAPG",
+    "name": "Triputra Agro Persada Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "DSNG",
+    "name": "Dharma Satya Nusantara Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "BIRD",
+    "name": "Blue Bird Tbk",
+    "sector": "Transportation & Logistics",
+    "has_prices": false
+  },
+  {
+    "code": "SMDR",
+    "name": "Samudera Indonesia Tbk",
+    "sector": "Transportation & Logistics",
+    "has_prices": false
+  },
+  {
+    "code": "GIAA",
+    "name": "Garuda Indonesia (Persero) Tbk",
+    "sector": "Transportation & Logistics",
+    "has_prices": false
+  },
+  {
+    "code": "ASSA",
+    "name": "Adi Sarana Armada Tbk",
+    "sector": "Transportation & Logistics",
+    "has_prices": false
+  },
+  {
+    "code": "BTPS",
+    "name": "Bank BTPN Syariah Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BFIN",
+    "name": "BFI Finance Indonesia Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "ARTO",
+    "name": "Bank Jago Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BBYB",
+    "name": "Bank Neo Commerce Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "AGRO",
+    "name": "Bank Raya Indonesia Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BJBR",
+    "name": "Bank Pembangunan Daerah Jawa Barat dan Banten Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "BJTM",
+    "name": "Bank Pembangunan Daerah Jawa Timur Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "AMAR",
+    "name": "Bank Amar Indonesia Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  },
+  {
+    "code": "ULTJ",
+    "name": "Ultra Jaya Milk Industry & Trading Company Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "CLEO",
+    "name": "Sariguna Primatirta Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "ROTI",
+    "name": "Nippon Indosari Corpindo Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "CAMP",
+    "name": "Campina Ice Cream Industry Tbk",
+    "sector": "Consumer Non-Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "MAPA",
+    "name": "MAP Aktif Adiperkasa Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "RALS",
+    "name": "Ramayana Lestari Sentosa Tbk",
+    "sector": "Consumer Cyclicals",
+    "has_prices": false
+  },
+  {
+    "code": "SRTG",
+    "name": "Saratoga Investama Sedaya Tbk",
+    "sector": "Financials",
+    "has_prices": false
+  }
+]
