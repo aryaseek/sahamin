@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Binary hasil build
+/bin/
+/migrate
+/seed
+/api
+*.exe
+
+# Data Postgres lokal (kalau di-mount ke folder)
+pgdata/
+
+# Test dan coverage
+*.out
+coverage.html
+
+# Editor dan OS
+.idea/
+.vscode/
+.DS_Store

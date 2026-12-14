@@ -1,9 +1,13 @@
 package main
 
 import (
+	"context"
 	"fmt"
+	"log"
 	"math"
 	"math/rand/v2"
+	"sahamin/internal/config"
+	"sahamin/internal/database"
 	"time"
 )
 
@@ -23,7 +27,7 @@ type Profile struct {
 	BaseVolume int
 }
 
-func generateStock(p Profile, start time.Time, days int) []Price {
+func generateStockPrice(p Profile, start time.Time, days int) []Price {
 	prices := make([]Price, 0, days)
 	prevClose := p.StartPrice
 	date := start
@@ -57,9 +61,17 @@ func generateStock(p Profile, start time.Time, days int) []Price {
 func main() {
 	profile := Profile{StartPrice: 121, Volatility: 0.30, Drift: 0.0003, BaseVolume: 13000000}
 	startDate := time.Date(2026, 11, 1, 0, 0, 0, 0, time.UTC)
-	prices := generateStock(profile, startDate, 30)
+	prices := generateStockPrice(profile, startDate, 30)
 
 	for i := 0; i < len(prices); i++ {
 		fmt.Println(prices[i])
 	}
+
+	ctx := context.Background()
+	cfg := config.Load()
+	db, err := database.Connect(ctx, cfg.DSN())
+	if err != nil {
+		log.Fatal(err)
+	}
+	defer db.Close()
 }

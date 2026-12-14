@@ -1,0 +1,56 @@
+package config
+
+import (
+	"log"
+	"net/url"
+	"os"
+
+	"github.com/joho/godotenv"
+)
+
+type Config struct {
+	Port    string
+	DBHost  string
+	DBPort  string
+	DBUser  string
+	DBPass  string
+	DBName  string
+	SSLMode string
+}
+
+func get(key, def string) string {
+	if v := os.Getenv(key); v != "" {
+		return v
+	}
+	return def
+}
+
+func Load() *Config {
+	_ = godotenv.Load()
+
+	cfg := &Config{
+		Port:    get("PORT", "8080"),
+		DBHost:  get("DB_HOST", "127.0.0.1"),
+		DBPort:  get("DB_PORT", "5432"),
+		DBUser:  os.Getenv("DB_USER"),
+		DBPass:  os.Getenv("DB_PASSWORD"),
+		DBName:  os.Getenv("DB_NAME"),
+		SSLMode: get("DB_SSLMODE", "disable"),
+	}
+
+	if cfg.DBUser == "" || cfg.DBName == "" {
+		log.Fatal("DB_USER dan DB_NAME harus diisi di .env")
+	}
+	return cfg
+}
+
+func (c *Config) DSN() string {
+	u := url.URL{
+		Scheme:   "postgres",
+		User:     url.UserPassword(c.DBUser, c.DBPass),
+		Host:     c.DBHost + ":" + c.DBPort,
+		Path:     c.DBName,
+		RawQuery: "sslmode=" + c.SSLMode,
+	}
+	return u.String()
+}
