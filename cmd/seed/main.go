@@ -146,6 +146,13 @@ func main() {
 			}
 		}
 
+		_, err = db.Exec(ctx,
+			`UPDATE stocks SET has_prices = true WHERE code = $1`,
+			stock.Code,
+		)
+		if err != nil {
+			log.Fatal(err)
+		}
 	}
 
 }
