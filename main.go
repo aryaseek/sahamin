@@ -27,6 +27,11 @@ func main() {
 	stockHandler := handler.NewStockHandler(stockRepo)
 
 	mux.HandleFunc("GET /api/stocks", stockHandler.GetAllStocks)
+	mux.HandleFunc("GET /api/stocks/{code}", stockHandler.GetStock)
+
+	// GET /api/stocks                                  daftar saham
+	// GET /api/stocks/{code}                        detail satu saham
+	// GET /api/stocks/{code}/prices?start=&end=&interval=
 
 	fmt.Println("Server running at", cfg.Port)
 	serverErr := http.ListenAndServe(":"+cfg.Port, mux)
