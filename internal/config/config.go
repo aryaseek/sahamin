@@ -26,7 +26,10 @@ func get(key, def string) string {
 }
 
 func Load() *Config {
-	_ = godotenv.Load()
+	err := godotenv.Load()
+	if err != nil {
+		log.Println("peringatan: .env tidak terbaca:", err)
+	}
 
 	cfg := &Config{
 		Port:    get("PORT", "8080"),
@@ -39,7 +42,7 @@ func Load() *Config {
 	}
 
 	if cfg.DBUser == "" || cfg.DBName == "" {
-		log.Fatal("DB_USER dan DB_NAME harus diisi di .env")
+		log.Fatal("DB_USER dan DB_NAME harus diisi (cek .env atau environment)")
 	}
 	return cfg
 }
