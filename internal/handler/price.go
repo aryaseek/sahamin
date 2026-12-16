@@ -2,6 +2,7 @@ package handler
 
 import (
 	"encoding/json"
+	"fmt"
 	"net/http"
 	"sahamin/internal/model"
 	"sahamin/internal/repository"
@@ -27,7 +28,7 @@ func (h *PriceHandler) GetPricesByStock(writer http.ResponseWriter, request *htt
 	}
 	startParams := params.Get("start")
 	if startParams == "" {
-		startParams = time.Now().AddDate(0, -1, 0).Format("2006-01-02")
+		startParams = time.Now().AddDate(0, -3, 0).Format("2006-01-02")
 	}
 
 	start, err := time.Parse("2006-01-02", startParams)
@@ -42,6 +43,7 @@ func (h *PriceHandler) GetPricesByStock(writer http.ResponseWriter, request *htt
 	}
 
 	query := model.PriceQuery{Code: stockCode, Start: start, End: end}
+	fmt.Println(query)
 	prices, err := h.repo.FindAllWithStockCode(request.Context(), query)
 	if err != nil {
 		http.Error(writer, "failed to get prices", http.StatusInternalServerError)

@@ -119,11 +119,11 @@ func main() {
 	defer db.Close()
 
 	stockList := loadStocks()
-	startDate := time.Date(2026, 11, 1, 0, 0, 0, 0, time.UTC)
+	startDate := time.Date(2026, 1, 1, 0, 0, 0, 0, time.UTC)
 	for _, stock := range stockList {
 		fmt.Println(stock)
 		profile := newProfile(stock.Code)
-		prices := generateStockPrice(profile, startDate, 500)
+		prices := generateStockPrice(profile, startDate, 1500)
 
 		_, err := db.Exec(ctx,
 			`INSERT INTO stocks (code, name, sector, has_prices)
