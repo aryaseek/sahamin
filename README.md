@@ -159,7 +159,6 @@ Detail lengkap ada di `schema.sql`.
 - [x] Seeder saham
 - [x] API: daftar saham, detail saham, harga harian
 - [x] Halaman chart (list saham + candlestick)
-- [ ] Parameter `interval` (weekly, monthly)
 - [ ] Autentikasi dan watchlist
 - [ ] Bandarmologi (broker activity)
 
