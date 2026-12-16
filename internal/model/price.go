@@ -3,7 +3,7 @@ package model
 import "time"
 
 type Price struct {
-	StockCode string    `json:"stockCode"`
+	StockCode string    `json:"stock_code"`
 	Date      time.Time `json:"date"`
 	Open      int       `json:"open"`
 	High      int       `json:"high"`
