@@ -1,8 +1,8 @@
 package model
 
 type Stock struct {
-	Code      string
-	Name      string
-	Sector    string
-	HasPrices bool
+	Code      string `json:"code"`
+	Name      string `json:"name"`
+	Sector    string `json:"sector"`
+	HasPrices bool   `json:"hasPrices"`
 }

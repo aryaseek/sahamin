@@ -21,12 +21,13 @@ func main() {
 	}
 	defer db.Close()
 
-	mux.HandleFunc("/", handler.HandleHome)
-
 	stockRepo := repository.NewStockRepository(db)
 	priceRepo := repository.NewPriceRepository(db)
 	stockHandler := handler.NewStockHandler(stockRepo)
 	priceHandler := handler.NewPriceHandler(priceRepo)
+
+	mux.HandleFunc("/", handler.HandleHome)
+	mux.Handle("GET /static/", http.StripPrefix("/static/", http.FileServer(http.Dir("static"))))
 
 	mux.HandleFunc("GET /api/stocks", stockHandler.GetAllStocks)
 	mux.HandleFunc("GET /api/stocks/{code}", stockHandler.GetStock)

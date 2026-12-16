@@ -3,18 +3,18 @@ package model
 import "time"
 
 type Price struct {
-	StockCode string
-	Date      time.Time
-	Open      int
-	High      int
-	Low       int
-	Close     int
-	Volume    float64
+	StockCode string    `json:"stockCode"`
+	Date      time.Time `json:"date"`
+	Open      int       `json:"open"`
+	High      int       `json:"high"`
+	Low       int       `json:"low"`
+	Close     int       `json:"close"`
+	Volume    float64   `json:"volume"`
 }
 
 type PriceQuery struct {
-	Code  string
-	Start time.Time
-	End   time.Time
+	Code  string    `json:"code"`
+	Start time.Time `json:"start"`
+	End   time.Time `json:"end"`
 	// Interval string
 }

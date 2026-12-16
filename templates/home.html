@@ -1,9 +1,135 @@
 <!doctype html>
-<html>
+<html lang="id">
     <head>
-        <title>Sahamin</title>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1"
+        />
+        <title>Sahamin – Chart</title>
+        <link
+            rel="preconnect"
+            href="https://fonts.googleapis.com"
+        />
+        <link
+            rel="preconnect"
+            href="https://fonts.gstatic.com"
+            crossorigin
+        />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        />
+        <link
+            rel="stylesheet"
+            href="/static/css/style.css"
+        />
     </head>
     <body>
-        <h1>UUHUUUY</h1>
+        <div class="app">
+            <nav
+                class="sidebar"
+                aria-label="Menu utama"
+            >
+                <div class="logo">S</div>
+                <button
+                    type="button"
+                    class="menu-btn"
+                    aria-current="page"
+                >
+                    <svg
+                        width="22"
+                        height="22"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#4c8dff"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        aria-hidden="true"
+                    >
+                        <path
+                            d="M6 4v16M6 7v6M12 9v10M12 12v4M18 3v14M18 6v8"
+                        />
+                    </svg>
+                    Chart
+                </button>
+            </nav>
+
+            <section
+                class="list-panel"
+                aria-label="Daftar saham"
+            >
+                <div class="list-head">
+                    <div class="list-title">Saham</div>
+                    <input
+                        id="search"
+                        class="search"
+                        type="search"
+                        placeholder="Cari kode atau nama"
+                        aria-label="Cari kode atau nama saham"
+                        autocomplete="off"
+                    />
+                    <div
+                        id="list-meta"
+                        class="list-meta"
+                    ></div>
+                </div>
+                <div
+                    id="stock-list"
+                    class="stock-list"
+                ></div>
+            </section>
+
+            <section
+                class="main"
+                aria-label="Chart saham"
+            >
+                <div>
+                    <div class="title-row">
+                        <h1 id="h-code">-</h1>
+                        <span
+                            id="h-sub"
+                            class="subtitle"
+                            >Pilih saham di sebelah kiri</span
+                        >
+                    </div>
+                    <div class="price-row">
+                        <span
+                            id="h-price"
+                            class="price"
+                            >-</span
+                        >
+                        <span
+                            id="h-change"
+                            class="change"
+                        ></span>
+                    </div>
+                </div>
+
+                <div
+                    class="ohlc"
+                    aria-live="polite"
+                >
+                    <span id="o-date">Tgl <b>-</b></span>
+                    <span id="o-open">O <b>-</b></span>
+                    <span id="o-high">H <b>-</b></span>
+                    <span id="o-low">L <b>-</b></span>
+                    <span id="o-close">C <b>-</b></span>
+                    <span id="o-vol">Vol <b>-</b></span>
+                </div>
+
+                <div class="chart-box">
+                    <div id="chart"></div>
+                    <div
+                        id="overlay"
+                        class="overlay"
+                        role="status"
+                    ></div>
+                </div>
+            </section>
+        </div>
+
+        <script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+        <script src="/static/js/app.js"></script>
     </body>
 </html>
