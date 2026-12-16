@@ -23,8 +23,8 @@ Aplikasi analisis saham (demo, data dummy). Backend Go + PostgreSQL, menyediakan
 
 ```
 sahamin/
+├── main.go                 # entry point HTTP server
 ├── cmd/
-│   ├── server/main.go      # entry point HTTP server
 │   └── seeder/main.go      # entry point seeder
 ├── internal/
 │   ├── config/             # baca .env, rakit DSN
@@ -95,7 +95,7 @@ Jalankan dari root project, karena path `data/stocks.json` relatif terhadap temp
 ### 6. Jalankan server
 
 ```bash
-go run ./cmd/server
+go run .
 ```
 
 Buka `http://localhost:8080` (sesuaikan dengan `PORT` di `.env`).
