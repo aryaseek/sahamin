@@ -9,13 +9,15 @@ import (
 )
 
 type Config struct {
-	Port    string
-	DBHost  string
-	DBPort  string
-	DBUser  string
-	DBPass  string
-	DBName  string
-	SSLMode string
+	Port         string
+	DBHost       string
+	DBPort       string
+	DBUser       string
+	DBPass       string
+	DBName       string
+	SSLMode      string
+	RedisAddress string
+	RedisPass    string
 }
 
 func get(key, def string) string {
@@ -32,13 +34,15 @@ func Load() *Config {
 	}
 
 	cfg := &Config{
-		Port:    get("PORT", "8080"),
-		DBHost:  get("DB_HOST", "127.0.0.1"),
-		DBPort:  get("DB_PORT", "5432"),
-		DBUser:  os.Getenv("DB_USER"),
-		DBPass:  os.Getenv("DB_PASSWORD"),
-		DBName:  os.Getenv("DB_NAME"),
-		SSLMode: get("DB_SSLMODE", "disable"),
+		Port:         get("PORT", "8080"),
+		DBHost:       get("DB_HOST", "127.0.0.1"),
+		DBPort:       get("DB_PORT", "5432"),
+		DBUser:       os.Getenv("DB_USER"),
+		DBPass:       os.Getenv("DB_PASSWORD"),
+		DBName:       os.Getenv("DB_NAME"),
+		SSLMode:      get("DB_SSLMODE", "disable"),
+		RedisAddress: get("REDIS_ADDR", "localhost:6379"),
+		RedisPass:    os.Getenv("REDIS_PASSWORD"),
 	}
 
 	if cfg.DBUser == "" || cfg.DBName == "" {
