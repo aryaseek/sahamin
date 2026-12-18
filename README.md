@@ -10,6 +10,7 @@ Aplikasi analisis saham (demo, data dummy). Backend Go + PostgreSQL, menyediakan
 - Harga harian per saham (open, high, low, close, volume)
 - Halaman chart: list saham + candlestick (sedang dikerjakan)
 - Seeder untuk mengisi data saham dan harga
+- AI agent untuk tanya-jawab seputar saham (rencana, lihat bagian AI agent)
 
 ## Tech stack
 
@@ -18,6 +19,7 @@ Aplikasi analisis saham (demo, data dummy). Backend Go + PostgreSQL, menyediakan
 - [pgx v5](https://github.com/jackc/pgx) (`pgxpool`)
 - [godotenv](https://github.com/joho/godotenv) untuk membaca `.env`
 - [TradingView Lightweight Charts](https://tradingview.github.io/lightweight-charts/) untuk chart di frontend
+- [Ollama](https://ollama.com/) untuk menjalankan LLM lokal (rencana)
 
 ## Struktur project
 
@@ -153,6 +155,22 @@ Catatan: harga dalam rupiah (bilangan bulat), volume dalam lot.
 
 Detail lengkap ada di `schema.sql`.
 
+## AI agent (rencana)
+
+Agent tanya-jawab saham yang berjalan di LLM lokal lewat Ollama, memakai model kecil (model dipilih belakangan). Agent memakai pola tool use: LLM memilih tool, backend Go menjalankannya, hasilnya dikembalikan ke LLM sampai jawaban siap.
+
+Tool yang direncanakan (memanggil repository yang sudah ada):
+
+| Tool | Sumber data |
+|---|---|
+| Daftar dan cari saham | `stocks` |
+| Detail saham | `stocks` |
+| Harga historis | `prices` |
+| Aktivitas broker | `broker_activity` |
+| Watchlist user | `watchlist` |
+
+Rencana awal: agent hanya membaca data (tidak mengubah apa pun), dan jawabannya menyebut bahwa data adalah dummy.
+
 ## Status
 
 - [x] Koneksi database, config dari `.env`
@@ -161,6 +179,7 @@ Detail lengkap ada di `schema.sql`.
 - [x] Halaman chart (list saham + candlestick)
 - [ ] Autentikasi dan watchlist
 - [ ] Bandarmologi (broker activity)
+- [ ] AI agent (Ollama, model kecil)
 
 ## Catatan pengembangan
 
